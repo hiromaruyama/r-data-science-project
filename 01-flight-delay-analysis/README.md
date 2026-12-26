@@ -10,7 +10,7 @@ using R and the nycflights13 dataset.
 - Investigate monthly and hourly delay patterns.
 - Explore relationships between weather and flight delays.
 
-## Technologies
+## Tools & Libraries
 - R
 - dplyr
 - ggplot2
